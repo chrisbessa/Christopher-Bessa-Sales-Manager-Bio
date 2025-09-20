@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Christopher Bessa | Sales</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <strong style="color:var(--blue); border-bottom:3px solid gold; padding-bottom:4px;">Christopher Bessa</strong>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <img src="profile.jpg" alt="Christopher Bessa">
+    <h1 style="font-size:38px;margin:8px 0; border-bottom:4px solid gold; display:inline-block; padding-bottom:4px;">Christopher Bessa</h1>
+    <p style="opacity:.95;margin-bottom:16px">Driving Growth in Medical Device & Pharmaceutical Sales</p>
+    <p style="max-width:720px;line-height:1.6;margin-bottom:18px">
+      Experienced sales leader with a strong background in medical device, pharmaceutical, and chemical industries.
+      Skilled at building long-term client relationships, managing multimillion-dollar contracts, and consistently exceeding sales targets.
+      Adept at translating complex technical products into clear value propositions that drive growth and improve outcomes.
+    </p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+      <a class="btn primary" href="resume.pdf" download>Download Resume</a>
+      <a class="btn primary" href="cover-letter.pdf" download>Download Cover Letter</a>
+      <a class="btn outline" href="https://www.linkedin.com/in/christopher-bessa-bsche-31a89449/" target="_blank">LinkedIn</a>
+      <a class="btn cta" href="#contact">Let’s Connect</a>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <h2 style="color:var(--blue)">About Me</h2>
+    <p>I am a results-driven sales leader with over a decade of experience in highly regulated industries including medical device,
+    pharmaceutical, and chemical sectors. With a proven track record of exceeding quotas, building strong client relationships,
+    and negotiating multimillion-dollar contracts, I specialize in delivering value-driven solutions to healthcare providers,
+    government clients, and industrial partners.</p>
+  </section>
+
+  <section id="experience" class="section light">
+    <h2 style="text-align:center;color:var(--blue)">Experience Highlights</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Jobe & Company</h3>
+        <div class="small">Engineer & Outside Sales Manager</div>
+        <ul>
+          <li>Managed 330+ accounts across medical, pharma & government sectors.</li>
+          <li>Closed $15.5M+ in projects in 2023.</li>
+          <li>Secured 100+ new accounts in 2022.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>ISBC Agro Chem, Inc.</h3>
+        <div class="small">President & Co‑Founder</div>
+        <ul>
+          <li>Raised $1M+ in financing.</li>
+          <li>Generated $2M in first‑year sales.</li>
+          <li>Built partnerships with large agricultural enterprises.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>FCG Chemical, Inc.</h3>
+        <div class="small">Vice President</div>
+        <ul>
+          <li>Negotiated $5M+ in pharma & manufacturing contracts.</li>
+          <li>Directed operations, P&L, and client development.</li>
+          <li>Co‑founded spin‑off company ISBC Agro Chem.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2 style="color:var(--blue)">Key Skills</h2>
+    <p>Client Acquisition & Retention • Contract Negotiation • Territory & Account Management • CRM (Salesforce) •
+    Marketing Strategy • Healthcare & Pharma Industry Knowledge • Leadership & Team Development</p>
+  </section>
+
+  <section id="contact" class="section light" style="text-align:center">
+    <h2 style="color:var(--blue)">Get in Touch</h2>
+    <p>Interested in working together? Reach out to me directly by email, phone, or connect on LinkedIn.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a class="btn" href="mailto:Chris.M.Bessa@gmail.com" style="background:#e5e7eb">Email Me</a>
+      <a class="btn" href="tel:+18633263935" style="background:#e5e7eb">Call Me</a>
+      <a class="btn outline" href="https://www.linkedin.com/in/christopher-bessa-bsche-31a89449/" target="_blank">LinkedIn</a>
+    </div>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px">
+      <a class="btn primary" href="resume.pdf" download>Download Resume</a>
+      <a class="btn primary" href="cover-letter.pdf" download>Download Cover Letter</a>
+    </div>
+  </section>
+
+  <button id="topBtn" class="top" style="display:none" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <footer>© <span id="year"></span> Christopher Bessa</footer>
+
+<script>
+  const topBtn=document.getElementById('topBtn');window.addEventListener('scroll',()=>{if(window.scrollY>300){topBtn.style.display='flex'}else{topBtn.style.display='none'}});
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
